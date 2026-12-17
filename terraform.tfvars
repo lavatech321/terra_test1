@@ -1,0 +1,3 @@
+REGION="us-east-1"
+ACCESS_KEY_ID=""
+SECRET_KEY_ID=""
